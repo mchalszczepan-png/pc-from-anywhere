@@ -48,7 +48,7 @@ If you'd rather do it by hand, or the script doesn't support your distro:
 
 In my setup, tmux uses:
 
-- **Prefix:** `Ctrl+Space`
+- **Prefix:** `Ctrl+B`
 - **Save session:** `Prefix + Ctrl+s`
 - **Restore session:** `Prefix + Ctrl+r`
 

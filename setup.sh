@@ -182,10 +182,9 @@ set -g @plugin 'tmux-plugins/tmux-continuum'
 set -g @continuum-restore 'on'
 set -g @continuum-save-interval '15'
 
-# Custom prefix (optional — change or remove if you prefer Ctrl+b)
-set -g prefix C-Space
-unbind C-b
-bind C-Space send-prefix
+# Default prefix (Ctrl+B) — change if you prefer something else
+set -g prefix C-b
+bind C-b send-prefix
 
 # Save / restore shortcuts
 bind C-s run-shell ~/.tmux/plugins/tmux-resurrect/scripts/save.sh
@@ -260,7 +259,7 @@ fi
 echo ""
 echo "  4. ${BOLD}Install the tmux plugins${NC}"
 echo "     Open tmux on this PC, then press: prefix + I"
-echo "     (prefix is Ctrl+Space by default)"
+echo "     (prefix is Ctrl+B by default)"
 echo ""
 echo "  5. ${BOLD}Start a session${NC}"
 echo "     tmux new -s work"
