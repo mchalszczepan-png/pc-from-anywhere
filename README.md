@@ -19,7 +19,24 @@ A simple, free setup for using my PC from a phone or tablet, from anywhere in th
 - tmux-resurrect: https://github.com/tmux-plugins/tmux-resurrect
 - tmux-continuum: https://github.com/tmux-plugins/tmux-continuum
 
-## How it works
+## Quick setup (recommended)
+
+Run the setup script on your PC — it installs everything and configures tmux for you:
+
+```bash
+git clone https://github.com/mchalszczepan-png/pc-from-anywhere.git
+cd pc-from-anywhere
+chmod +x setup.sh
+./setup.sh
+```
+
+The script installs Tailscale, OpenSSH, tmux, and TPM, then writes your tmux config with resurrect + continuum enabled. It also prints your Tailscale IP at the end so you know what to connect to from your phone.
+
+Supported distros: Ubuntu/Debian, Fedora, Arch (and derivatives). For anything else, follow the manual steps below.
+
+## Manual setup
+
+If you'd rather do it by hand, or the script doesn't support your distro:
 
 1. Install and sign into Tailscale on both the PC and the phone/tablet.
 2. Connect to the PC over its Tailscale IP.
